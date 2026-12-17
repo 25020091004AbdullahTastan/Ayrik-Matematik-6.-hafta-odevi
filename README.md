@@ -1,0 +1,1 @@
+# Ayrik-Matematik-6.-hafta-odevi
